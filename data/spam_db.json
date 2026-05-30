@@ -1,0 +1,18 @@
+{
+  "casino@spam.com": {
+    "reason": "이메일은 의심스러운 출처에서 온 것으로, 사기성 내용이 포함되어 있습니다.",
+    "date": "2026-05-30T16:47:42.289086"
+  },
+  "YouVersion <no-reply@youversion.com>": {
+    "reason": "The email is promotional content from YouVersion and does not require a response or decision.",
+    "date": "2026-05-30T17:27:47.563156"
+  },
+  "pixel.official@nextlevelstudio.net": {
+    "reason": "The email is a service termination notice and does not require a response or decision.",
+    "date": "2026-05-30T17:27:49.866247"
+  },
+  "Google <no-reply@accounts.google.com>": {
+    "reason": "The email is a security alert from Google regarding account access, which is common for spam or phishing attempts.",
+    "date": "2026-05-30T17:36:31.910073"
+  }
+}

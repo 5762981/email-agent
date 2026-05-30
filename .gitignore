@@ -1,0 +1,10 @@
+.env
+venv/
+.python-version
+
+__pycache__/
+*.pyc
+*.pyo
+
+data/account.json
+data/token.json
